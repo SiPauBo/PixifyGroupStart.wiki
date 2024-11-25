@@ -64,7 +64,6 @@ Pixify is a web application aimed at enabling users to share, explore, and purch
 ## Development
 
 ### Folder Structure
-   ```plaintext
    Pixify/
    ├── certs/                  # SSL certificates
    ├── css/                    # Stylesheets

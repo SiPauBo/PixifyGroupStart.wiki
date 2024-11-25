@@ -64,15 +64,15 @@ Pixify is a web application aimed at enabling users to share, explore, and purch
 ## Development
 
 ### Folder Structure
-```plaintext
-Pixify/
-├── certs/                  # SSL certificates
-├── css/                    # Stylesheets
-├── images/                 # Static images
-├── includes/               # PHP includes for modularity
-├── pages/                  # Core pages (e.g., Discover, Profile)
-├── uploads/                # User-uploaded images
-└── README.md               # Project overview
+   ```plaintext
+   Pixify/
+   ├── certs/                  # SSL certificates
+   ├── css/                    # Stylesheets
+   ├── images/                 # Static images
+   ├── includes/               # PHP includes for modularity
+   ├── pages/                  # Core pages (e.g., Discover, Profile)
+   ├── uploads/                # User-uploaded images
+   └── README.md               # Project overview
 
 ---
 
